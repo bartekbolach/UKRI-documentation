@@ -1,0 +1,61 @@
+site_name: EOPro User & Architecture Guide
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - EOPro description: EOPro description.md
+  - Account registration with EODH and login to EOPro:
+    - Account registration with EODH: Account registration with EODH and login to EOPro/Account registration with EODH.md
+    - Login to EOPro: Account registration with EODH and login to EOPro/Login to EOPro.md
+  - Search mode:
+    - Search mode: Search mode/Search mode.md
+    - Data source catalogues available through EOPro: Search mode/Data source catalogues available through EOPro.md 
+    - Data sets selection: Search mode/Data sets selection.md
+    - Data sets configuration: Search mode/Data sets configuration.md
+    - Area of interest selection: Search mode/Area of interest selection.md
+    - Date range selection: Search mode/Date range selection.md
+    - Search: Search mode/Search.md
+    - Browse searching results: Search mode/Browse searching results.md
+  - Action creator mode:
+    - Action creator mode: Action creator mode/Action creator mode.md
+    - 'Action creator: user needs to login': Action creator mode/Action creator user needs to login.md
+    - 'Action creator: layout overview': Action creator mode/Action creator layout overview.md
+    - 'Action creator: workflow design': Action creator mode/Action creator workflow design.md
+    - 'Action creator: workflow execution': Action creator mode/Action creator workflow execution.md
+    - 'Action creator: workflow import & export': Action creator mode/Action creator workflow import & export.md
+    - 'Action creator: workflow results': Action creator mode/Action creator workflow results.md
+    - 'Action creator: multi-index assets': Action creator mode/Action creator multi-index assets.md
+    - 'Action creator: workflow history': Action creator mode/Action creator workflow history.md
+    - 'Action creator: workflow results download': Action creator mode/Action creator workflow results download.md
+    - 'Action creator: workflow presets/scenarios': Action creator mode/Action creator workflow presets.md
+    - 'Action creator: land cover changes scenario': Action creator mode/Action creator land cover changes scenario.md
+    - 'Action creator: water quality analysis scenario': Action creator mode/Action creator water quality analysis scenario.md
+    - 'Action creator: workflow results color coding': Action creator mode/Action creator workflow results color coding.md
+    - 'Action creator: multiple functions': Action creator mode/Action creator multiple functions.md
+    - 'Action creator: workflow design validation': Action creator mode/Action creator workflow design validations.md
+    - 'Action creator: workflow navigation guidelines': Action creator mode/Action creator navigation guidelines.md
+    - 'Action creator: delete & cancel workflows': Action creator mode/Action creator delete and cancel workflows.md
+    - 'Action creator: switching between workspaces': Action creator mode/Action creator switching between workspaces.md
+    - 'Action creator: help': Action creator mode/Action creator help.md
+  - Time slider tool: Time slider tool.md
+  - Comparison tool: Comparison tool.md
+  - Measurement tool: Measurement tool.md
+  - General application help: General application help.md
+  - EOPro backend API: 
+    - EOPro backend API: EOPro backend API/EOPro backend API.md
+    - EOPro backend API - introduction: EOPro backend API/EOPro backend API introduction.md
+    - EOPro backend API - functionalities: EOPro backend API/EOPro backend API functionalities.md
+    - EOPro backend API - documentation: EOPro backend API/EOPro backend API documentation.md
+    - CWL file dynamic generation: EOPro backend API/CWL file dynamic generation.md
+  - EOPro architecture:
+    - EOPro architecture: EOPro architecture/EOPro architecture.md
+    - High-level architecture: EOPro architecture/High level architecture.md
+    - Key components: EOPro architecture/Key components.md
+    - Interaction with external services: EOPro architecture/Interaction with external services.md
+    - Authentication and security: EOPro architecture/Authentication and security.md
+    - Infrastructure requirements: EOPro architecture/Infrastructure requirements.md
+    - Integration with Telespazio ADES API: EOPro architecture/Integration with Telespazio ADES API.md
+    
+
