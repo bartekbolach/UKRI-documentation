@@ -32,6 +32,7 @@ nav:
     - 'Action creator: workflow presets/scenarios': Action creator mode/Action creator workflow presets.md
     - 'Action creator: land cover changes scenario': Action creator mode/Action creator land cover changes scenario.md
     - 'Action creator: water quality analysis scenario': Action creator mode/Action creator water quality analysis scenario.md
+    - 'Action creator: normalized burn ratio scenario': Action creator mode/Action creator normalized burn ratio scenario.md
     - 'Action creator: workflow results color coding': Action creator mode/Action creator workflow results color coding.md
     - 'Action creator: multiple functions': Action creator mode/Action creator multiple functions.md
     - 'Action creator: workflow design validation': Action creator mode/Action creator workflow design validations.md
